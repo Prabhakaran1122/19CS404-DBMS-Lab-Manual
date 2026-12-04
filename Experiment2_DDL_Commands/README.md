@@ -295,6 +295,9 @@ Location TEXT
 
 <img width="917" height="235" alt="image" src="https://github.com/user-attachments/assets/ee8f3abf-4ed2-4ff1-ba48-2064beb221e9" />
 
+**Module**
+<img width="1365" height="80" alt="image" src="https://github.com/user-attachments/assets/fe851fd9-e97b-4ad1-a5e7-c940bada1c27" />
+
 
 ## RESULT
 Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
