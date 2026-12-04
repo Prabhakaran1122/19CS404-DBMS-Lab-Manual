@@ -212,5 +212,9 @@ SELECT LOWER(ename) AS EmpName FROM emp;
 **Output:**  
 <img width="212" height="471" alt="image" src="https://github.com/user-attachments/assets/7ae34c6d-d6bc-455b-bb83-9919def1fe29" />
 
+**Module**
+<img width="1347" height="82" alt="image" src="https://github.com/user-attachments/assets/283c1015-120c-4bf8-bddc-a7464060dbe2" />
+
+
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
