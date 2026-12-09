@@ -248,5 +248,9 @@ WHERE dosage = (SELECT MIN(dosage) FROM Medications);
 **Output:**  
 <img width="732" height="316" alt="image" src="https://github.com/user-attachments/assets/1c1835cc-2a2e-490e-9f5e-721500ee32bf" />
 
+**Module**
+<img width="1298" height="78" alt="image" src="https://github.com/user-attachments/assets/77272a41-84bc-4ea6-9f51-7cac268eb862" />
+
+
 ## RESULT
 Thus, the SQL queries to implement subqueries and views have been executed successfully.
