@@ -220,5 +220,8 @@ HAVING AVG(income) BETWEEN 300000 AND 500000;
 **Output:**  
 <img width="446" height="252" alt="image" src="https://github.com/user-attachments/assets/c0c434aa-c6ec-448f-8d4d-9df71e1adc52" />
 
+**Module**
+<img width="1313" height="61" alt="image" src="https://github.com/user-attachments/assets/6aa6662e-3040-4f93-9e97-c2aaa4d8ad2a" />
+
 ## RESULT
 Thus, the SQL queries to implement aggregate functions, GROUP BY, and HAVING clause have been executed successfully.
